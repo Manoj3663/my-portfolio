@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>View CV | Manoj Kumar Reddy</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' }</script>
+  <style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+
+<body class="bg-[#fdf6ee] text-slate-900 min-h-screen">
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-white/70 backdrop-blur border-b border-[#e6e3df]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="font-bold text-lg">Manoj Kumar Reddy</h1>
+
+      <div class="flex items-center gap-6 text-sm">
+        <a href="index.html" class="hover:text-[#b08968]">Home</a>
+        <a href="index.html#projects" class="hover:text-[#b08968]">Projects</a>
+        <a href="index.html#contact" class="hover:text-[#b08968]">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CV CONTENT -->
+  <div class="max-w-3xl mx-auto p-10 mt-10 glass-card rounded-3xl shadow-xl border border-[#e6e3df]">
+    <h1 class="text-3xl font-bold mb-6 text-center">My CV</h1>
+
+    <iframe src="Manoj_Kumar_Reddy_CV.pdf"
+      class="w-full h-[700px] rounded-lg border border-slate-200 dark:border-slate-700">
+    </iframe>
+
+    <div class="flex justify-center mt-6">
+      <a href="Manoj_Kumar_Reddy_CV.pdf" download
+        class="bg-[#e7b7c8] hover:bg-[#d8a2b8] text-black px-8 py-3 rounded-full font-semibold">
+        Download CV
+      </a>
+    </div>
+  </div>
+
+</body>
+
+</html>
